@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pawsitive Match | Our Advocacy</title>
+  <link rel="stylesheet" href="DONATION/style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="logo">
+    <img src="DONATION/logo.png" alt="Pawsitive Match Logo">
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="home page.html">Home</a></li>
+    <li><a href="browse.html">Browse</a></li>
+    <li><a href="search page.html">Search</a></li>
+    <li><a href="pet listing.html">Adopt</a></li>
+    <li><a href="DONATION.html">Donate</a></li>
+  </ul>
+
+  <div class="profile-container">
+    <img src="DONATION/user.png" class="profile-icon" onclick="toggleProfileMenu()">
+
+    <div class="profile-menu" id="profileMenu">
+    </div>
+  </div>
+</nav>
+
+<hr class="divider">
+
+<!-- ADVOCACY HEADER -->
+<div class="advocacy-header">
+  <h1>OUR ADVOCACY</h1>
+  </div>
+
+  <div class="advocacy-icons">
+    <div>🧑‍⚕️ Rescue</div>
+    <div>🤍 Care</div>
+    <div>🫶 Rehabilitation</div>
+  </div>
+</section>
+
+<!-- DONATION CARD -->
+<section class="donation-card">
+
+  <div class="donation-left">
+    <img src="DONATION/donate.png" alt="Rescue Dog">
+  </div>
+
+  <div class="donation-right">
+    <p class="donation-text">
+      Every donation helps save a life and provide food, medical care, and shelter for rescued animals.
+    </p>
+
+    <h3>DONATION OPTIONS</h3>
+
+    <div class="amount-buttons">
+      <button type="button" onclick="selectAmount(10)">10</button>
+      <button type="button" onclick="selectAmount(20)">20</button>
+      <button type="button" onclick="selectAmount(50)">50</button>
+      <button type="button" onclick="selectAmount(100)">100</button>
+      <button type="button" onclick="selectAmount(500)">500</button>
+      <button type="button" onclick="selectAmount(1000)">1000</button>
+    </div>
+
+
+    <div class="custom-amount">
+      <span>₱</span>
+      <input type="number" id="customAmount" placeholder="Custom Amount">
+    </div>
+
+
+    <div class="donation-type">
+      <label><input type="radio" name="donationType"> One-time donation</label>
+      <label><input type="radio" name="donationType"> Monthly support</label>
+    </div>
+
+    <button class="donate-btn" onclick="openDonation()">Donate Now ></button>
+  </div>
+
+  <div class="qr-section">
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=instapay" alt="QR Code">
+  </div>
+
+</section>
+
+<script src="DONATION/script.js"></script>
+<script src="auth-check.js"></script>
+</body>
+</html>

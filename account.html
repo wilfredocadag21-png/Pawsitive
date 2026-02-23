@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pawsitive Match</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="ACCOUNT/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <aside class="sidebar">
+    <div class="logo">
+        <i class="fa-solid fa-paw"></i>
+        <span class="logo-blue">Pawsitive</span>
+        <span class="logo-orange">Match</span>
+    </div>
+
+    <div class="profile-icon" onclick="openProfileModal()">
+      <i class="fa-solid fa-user"></i>
+    </div>
+    <div class="username" id="displayName">Your Name</div>
+
+    <button class="nav-btn" onclick="showSection('profile')">
+      <i class="fa-solid fa-id-card"></i> My Profile
+    </button>
+
+    <button class="nav-btn" onclick="showSection('favorites')">
+      <i class="fa-solid fa-heart"></i> My Favorites
+    </button>
+
+    <button class="nav-btn" onclick="showSection('messages')">
+      <i class="fa-solid fa-message"></i> Messages
+    </button>
+
+    <button class="nav-btn" onclick="showSection('adoption')">
+      <i class="fa-solid fa-paw"></i> Adoption Status
+    </button>
+
+    <button class="nav-btn logout" onclick="logout()">
+      <i class="fa-solid fa-right-from-bracket"></i> Log Out
+    </button>
+  </aside>
+
+  <main class="main">
+
+    <!-- PROFILE -->
+    <section id="profile" class="section active">
+      <h2>Profile & Identity Verification</h2>
+
+      <form class="profile-form" onsubmit="verifyID(event)">
+        <input type="text" id="name" name="name" placeholder="Full Name" required>
+        <input type="number" id="age" name="age" placeholder="Age" required>
+        <input type="date" id="dob" name="dob" required>
+        <input type="text" id="address" name="address" placeholder="Address" required>
+        <input type="tel" id="phone" name="phone" placeholder="Contact Number" required>
+
+        <label>Upload Valid ID (Image / PDF)</label>
+        <input type="file" id="idFile" accept="image/*,.pdf">
+
+        <button type="submit">Save & Verify</button>
+        <div class="status" id="verifyStatus"></div>
+      </form>
+    </section>
+
+    <!-- FAVORITES -->
+    <section id="favorites" class="section">
+      <h2>My Favorites</h2>
+      <div class="favorites-box">
+        No favorites yet. Add pets from their profile.
+      </div>
+    </section>
+
+    <!-- MESSAGES -->
+    <section id="messages" class="section">
+      <h2>Messages</h2>
+      <div class="messages-box">
+        <div class="welcome">
+          🐾 Welcome to Pawsitive Match! Feel free to ask us anything.
+        </div>
+
+        <textarea placeholder="Type your message here..."></textarea>
+        <button class="send-btn">Send Message</button>
+      </div>
+    </section>
+
+    <!-- ADOPTION -->
+    <section id="adoption" class="section">
+      <h2>Adoption Status</h2>
+      <div class="adoption-box">
+        No adoption activity yet. Click Adopt on a pet profile to begin.
+      </div>
+    </section>
+
+  </main>
+
+  <script src="ACCOUNT/script.js"></script>
+  <script src="auth-check.js"></script>
+</body>
+</html>

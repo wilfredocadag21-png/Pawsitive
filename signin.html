@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pawsitive Match Sign In</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="SIGN IN and LOG IN/style.css">
+</head>
+<body>
+
+    <div class="background-container">
+        <div class="login-modal">
+            <h2 class="title">JOIN PAWSITIVE MATCH</h2>
+            
+            <form id="signInForm">
+    <div class="input-group">
+        <label>Name:</label>
+        <input type="text" name="name" required>
+    </div>
+
+    <div class="input-group">
+        <label>Email:</label>
+        <input type="email" name="email" required>
+    </div>
+
+    <div class="input-group">
+        <label>Password:</label>
+        <input type="password" name="password" id="passwordInput" required>
+    </div>
+
+                <div class="show-pass-container">
+                    <input type="checkbox" id="togglePassword">
+                    <label for="togglePassword">Show Password</label>
+                </div>
+
+                <button type="submit" id="submitBtn" class="login-btn">Sign in</button>
+            </form>
+
+            <p class="divider">By signing up, you agree to our Terms & Privacy Policy</p>
+            <p class="divider">or</p>
+
+            <div class="social-icons">
+                <img src="SIGN IN and LOG IN/facebook.png" alt="FB">
+                <img src="SIGN IN and LOG IN/instagram.png" alt="IG">
+                <img src="SIGN IN and LOG IN/phone.png" alt="Phone">
+            </div>
+
+            <p class="footer-text">Already a User? <a href="login.html">Log in</a></p>
+        </div>
+    </div>
+
+    <script>
+        // JavaScript for Show Password Toggle
+        const passwordInput = document.getElementById('passwordInput');
+        const toggleCheckbox = document.getElementById('togglePassword');
+
+        toggleCheckbox.addEventListener('change', function() {
+            if (this.checked) {
+                passwordInput.type = 'text';
+            } else {
+                passwordInput.type = 'password';
+            }
+        });
+    </script>
+
+    <script src="SIGN IN and LOG IN/script.js"></script>
+</body>
+</html>
